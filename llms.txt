@@ -1,0 +1,62 @@
+# ClimaPilot
+
+> Field companion for heat pump, AC & refrigeration technicians in the EU: service logbook, PDF reports, annual reminders, F-gas labels (EU 2024/573) & 17 calculators.
+
+ClimaPilot is an iPhone and iPad app (App Store: https://apps.apple.com/app/id6846401039) for heat pump installers, HVAC engineers and refrigeration technicians in the EU. Free: all 17 calculators and up to 5 installations. ClimaPilot Pro: €79.99/year or €8.99/month. Members of the Slovak association SZ CHKT get Pro for €39.99/year with a code from the association. Android version in preparation. Available in English, Slovak, Czech, German, French, Spanish, Italian, Dutch, Polish and Hungarian.
+
+## Description
+
+ClimaPilot is the all-in-one field companion for heat pump installers, HVAC engineers, and refrigeration technicians across the European Union.
+
+Replace paper forms, spreadsheets, and separate apps: scan any equipment nameplate, manage heat pumps (including R290/R32), air conditioners, and refrigeration circuits, run 17 engineering calculators, print EU 2024/573 thermal labels, and email signed PDF service reports straight from the job site.
+
+HEAT PUMP & HVAC INSTALLATION MANAGEMENT
+• Track heat pumps (air-to-water, ground/water), split/multi AC, cold rooms, and VRF/chillers
+• Store thermal capacity (kW), indoor unit / hydrobox serial numbers, heating system details, commissioning date, and warranty period
+• Scan nameplates with your camera to auto-fill refrigerant, charge, manufacturer, model, and serial number
+• One-tap customer call, SMS, and turn-by-turn navigation to the site
+
+SERVICE SCHEDULE, MAP & DAILY ROUTE
+• Track mandatory EU 2024/573 F-gas leak checks, follow-ups after repair, detector checks, AND annual warranty servicing (ideal for R290/R32 heat pumps)
+• Interactive map of installations colour-coded by urgency with quick preview cards
+• Optimised daily or 7-day service routes, local reminders, and .ics calendar export
+
+LOGBOOK, CHECKLISTS & PDF REPORTS
+• Dedicated checklists for Heat Pump Annual Service, Heat Pump Commissioning, and AC Maintenance
+• Before/after photo documentation, on-screen customer signature, and company logo in PDF headers
+• Export individual PDF service reports or a complete 5-year Equipment Logbook PDF (Art. 7 compliance)
+• Import measurements from testo, Fieldpiece, measureQuick, and NAVAC (PDF, CSV, photo)
+• Annual F-gas charge & recovery summary with CSV export
+
+EU 2024/573 LABELS IN 10 EU LANGUAGES
+• Print Leak Check, Refrigerant, ODS/R22, Detector Check, and Operation Ban labels via AirPrint or thermal label printers (Brother QL, P-touch, Niimbot, Phomemo, Zebra); A4 label sheets on any printer, starting at any position
+• Choose a separate document language for labels and PDF reports — ideal when working across EU borders
+• QR codes on labels open the installation immediately
+
+17 FIELD CALCULATORS
+SCOP & ηs (EN 14825), SPF & renewable share, heat pump noise level, AC inspection > 70 kW, P/T for 100+ refrigerants, superheat & subcooling, line-length charge, EN 378 room charge limit, nitrogen pressure test, vacuum decay test, CO₂ equivalent & thresholds, leak rate %, EU 2024/573 bans, recovery cylinder fill, psychrometrics, electrical, and unit converter. Save pressure, vacuum, and superheat results directly into the installation logbook.
+
+PRIVACY FIRST
+All data stays on your device and in your private iCloud. No account required, no tracking, no third-party servers.
+
+FREE AND PRO
+Free: all 17 calculators and up to 5 installations including labels, service schedule, reminders and backup.
+ClimaPilot Pro (yearly or monthly subscription; the price is shown in the app before you buy): unlimited installations, logbook, signed PDF reports and equipment logbook PDF, before/after photos, reports by e-mail, measurement import and the annual summary.
+The subscription renews automatically unless cancelled at least 24 hours before the end of the current period in Settings → [your name] → Subscriptions.
+
+## Pages
+
+- [English](https://joztoz.github.io/climapilot/)
+- [Slovenčina](https://joztoz.github.io/climapilot/sk/)
+- [Čeština](https://joztoz.github.io/climapilot/cs/)
+- [Deutsch](https://joztoz.github.io/climapilot/de/)
+- [Français](https://joztoz.github.io/climapilot/fr/)
+- [Español](https://joztoz.github.io/climapilot/es/)
+- [Italiano](https://joztoz.github.io/climapilot/it/)
+- [Nederlands](https://joztoz.github.io/climapilot/nl/)
+- [Polski](https://joztoz.github.io/climapilot/pl/)
+- [Magyar](https://joztoz.github.io/climapilot/hu/)
+- [Support](https://joztoz.github.io/climapilot-support/)
+- [Privacy policy](https://joztoz.github.io/climapilot-support/privacy.html)
+
+Contact: apps@maddog.sk
