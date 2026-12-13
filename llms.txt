@@ -46,16 +46,16 @@ The subscription renews automatically unless cancelled at least 24 hours before 
 
 ## Pages
 
-- [English](https://joztoz.github.io/climapilot/)
-- [Slovenčina](https://joztoz.github.io/climapilot/sk/)
-- [Čeština](https://joztoz.github.io/climapilot/cs/)
-- [Deutsch](https://joztoz.github.io/climapilot/de/)
-- [Français](https://joztoz.github.io/climapilot/fr/)
-- [Español](https://joztoz.github.io/climapilot/es/)
-- [Italiano](https://joztoz.github.io/climapilot/it/)
-- [Nederlands](https://joztoz.github.io/climapilot/nl/)
-- [Polski](https://joztoz.github.io/climapilot/pl/)
-- [Magyar](https://joztoz.github.io/climapilot/hu/)
+- [English](https://maddog.sk/climapilot/)
+- [Slovenčina](https://maddog.sk/climapilot/sk/)
+- [Čeština](https://maddog.sk/climapilot/cs/)
+- [Deutsch](https://maddog.sk/climapilot/de/)
+- [Français](https://maddog.sk/climapilot/fr/)
+- [Español](https://maddog.sk/climapilot/es/)
+- [Italiano](https://maddog.sk/climapilot/it/)
+- [Nederlands](https://maddog.sk/climapilot/nl/)
+- [Polski](https://maddog.sk/climapilot/pl/)
+- [Magyar](https://maddog.sk/climapilot/hu/)
 - [Support](https://joztoz.github.io/climapilot-support/)
 - [Privacy policy](https://joztoz.github.io/climapilot-support/privacy.html)
 
